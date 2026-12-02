@@ -1,18 +1,16 @@
 # Izan Cuesta Corbí
 
-I'm an **Artificial Intelligence Engineering** student at the University of Alicante (Spain). I like understanding *why* a model works, choosing the right metric, checking for data leakage, and looking at what the errors actually mean.
+Final year **AI Engineering** student at the **University of Alicante**. 
 
-I'm looking for internships and junior opportunities in **machine learning, deep learning and data science**.
+I interested in why a model works, choosing the right metric, checking for data leakage, and looking at what the errors actually mean.
 
-## What I work on
+## What I've worked with
 
 - **Machine learning:** supervised and unsupervised learning, imbalanced data, ensembles and boosting, clustering, anomaly detection
-- **Deep learning:** neural networks, generative models (autoencoders) and training/regularisation trade-offs
-- **Computer vision and medical imaging:** image analysis, feature extraction from MRI
-- **Natural language processing:** text modelling and language-based AI systems
-- **Reinforcement learning:** policy-gradient methods and variance reduction
-- **Data engineering:** data cleaning, SQL, reproducible preprocessing pipelines
+- **Deep learning:** neural networks and generative models (autoencoders)
+- **Computer vision and medical imaging:** image analysis and feature extraction from MRI
 - **Responsible AI:** model evaluation beyond accuracy, explainability and fairness auditing
+- **Data:** cleaning and preprocessing pipelines, with some SQL
 
 ## Featured Projects
 
@@ -21,7 +19,7 @@ I'm looking for internships and junior opportunities in **machine learning, deep
 | [**VAE vs Wasserstein Autoencoder**](https://github.com/izancuesta14/vae-wae-generative-models) | VAE (KL) compared with a Wasserstein Autoencoder (MMD) across 2D images and 3D voxel grids (MNIST, FashionMNIST, CIFAR-10, 3D-MNIST, ModelNet10), focused on where each regulariser breaks. |
 | [**HMDA Fairness Audit**](https://github.com/izancuesta14/hmda-fairness-audit) | Detecting, quantifying and mitigating racial bias in mortgage lending decisions (HMDA New York 2024) with LightGBM, SHAP and Fairlearn. |
 
-More work, including coursework on classification, clustering, anomaly detection and reinforcement learning, is in my [repositories](https://github.com/izancuesta14?tab=repositories).
+More work, including coursework on classification, clustering, anomaly detection, reinforcement learning and NLP, is in my [repositories](https://github.com/izancuesta14?tab=repositories).
 
 ## Tech Stack
 
@@ -35,15 +33,13 @@ More work, including coursework on classification, clustering, anomaly detection
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-**Also used:** LightGBM, SHAP, Fairlearn, Seaborn, UMAP, Gymnasium
+**Also used:** LightGBM, SHAP, Fairlearn, OpenCV, TensorFlow, Seaborn, UMAP, Gymnasium, Docker
 
 ## Currently
 
-🎓 Working on my **final degree project (TFG)**: designing and optimising a **radiomics-based machine learning pipeline for the quantitative analysis of brain tumours from MRI scans**.
+🎓 Working on my **final degree project (TFG)**: segmentation of gliomas and survival prediction from MRI scans, using deep learning and radiomics.
 
 ## Get in touch
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:izancuesta14@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/izan-cuesta-corb%C3%AD-16a111449)
-
-📧 izancuesta14@gmail.com
