@@ -2,7 +2,7 @@
 
 Final year **AI Engineering** student at the **University of Alicante**. 
 
-I interested in why a model works, choosing the right metric, checking for data leakage, and looking at what the errors actually mean.
+I'm interested in why a model works, choosing the right metric, checking for data leakage, and looking at what the errors actually mean.
 
 ## What I've worked with
 
